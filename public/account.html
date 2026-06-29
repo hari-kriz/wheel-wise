@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My account — Wheel Wise</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/">Wheel<span>Wise</span></a>
+      <nav class="site-nav" aria-label="Primary">
+        <a class="btn btn-ghost" href="#" id="logout-btn">Log out</a>
+      </nav>
+    </header>
+
+    <main class="auth-wrap">
+      <div class="auth-card">
+        <h1>My account</h1>
+        <p class="sub">
+          Verification status:
+          <span class="badge badge-unverified" id="verif-badge">…</span>
+        </p>
+
+        <div class="form-msg" id="msg" role="alert"></div>
+
+        <form id="profile-form" novalidate>
+          <div class="field">
+            <label for="display_name">Display name</label>
+            <input id="display_name" type="text" required />
+            <p class="hint">2–50 characters.</p>
+          </div>
+          <div class="field">
+            <label for="phone">Mobile number</label>
+            <input id="phone" type="tel" inputmode="numeric" placeholder="9876543210" />
+            <p class="hint">10 digits, starting 6–9.</p>
+          </div>
+          <div class="field">
+            <label for="city">City</label>
+            <input id="city" type="text" />
+          </div>
+          <div class="field">
+            <label for="photo">Profile photo</label>
+            <input id="photo" type="file" accept="image/jpeg,image/png" />
+            <p class="hint">JPEG or PNG, up to 5 MB.</p>
+          </div>
+          <button class="btn btn-primary btn-lg btn-block" type="submit" id="save-btn">
+            Save profile
+          </button>
+        </form>
+      </div>
+
+      <div class="auth-card" style="margin-top: 1.5rem">
+        <h1 style="font-size: 1.25rem">Identity verification</h1>
+        <p class="sub">
+          Upload a government-issued ID. A reviewer checks it before you can publish a
+          listing or confirm a booking.
+        </p>
+        <div class="form-msg" id="kyc-msg" role="alert"></div>
+        <form id="kyc-form" novalidate>
+          <div class="field">
+            <label for="doc">Identity document</label>
+            <input id="doc" type="file" accept="image/jpeg,image/png,application/pdf" required />
+            <p class="hint">JPEG, PNG, or PDF, up to 10 MB.</p>
+          </div>
+          <button class="btn btn-primary btn-block" type="submit" id="kyc-btn">
+            Submit for verification
+          </button>
+        </form>
+      </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/supabaseClient.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/account.js"></script>
+  </body>
+</html>

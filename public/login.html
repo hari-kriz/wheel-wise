@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Log in — Wheel Wise</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/">Wheel<span>Wise</span></a>
+      <nav class="site-nav" aria-label="Primary">
+        <a class="btn btn-primary" href="signup.html">Sign up</a>
+      </nav>
+    </header>
+
+    <main class="auth-wrap">
+      <div class="auth-card">
+        <h1>Welcome back</h1>
+        <p class="sub">Log in to manage your listings and bookings.</p>
+
+        <div class="form-msg" id="msg" role="alert"></div>
+
+        <form id="login-form" novalidate>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" autocomplete="current-password" required />
+          </div>
+          <button class="btn btn-primary btn-lg btn-block" type="submit" id="submit-btn">
+            Log in
+          </button>
+        </form>
+
+        <p class="auth-alt">New to Wheel Wise? <a href="signup.html">Create an account</a></p>
+      </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/supabaseClient.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/login.js"></script>
+  </body>
+</html>

@@ -1,5 +1,5 @@
-// Landing page logic. Confirms the Supabase client is reachable and wires up
-// placeholder navigation. Real auth/listing pages come in later build steps.
+// Landing page logic: footer year, Supabase connection check, and
+// session-aware navigation.
 (function () {
   "use strict";
 
@@ -17,40 +17,47 @@
     if (state) statusEl.classList.add(state);
   }
 
-  function checkConnection() {
-    if (!window.supabaseClient) {
-      setStatus("Supabase client not initialised. Check config.js.", "err");
-      return;
-    }
-
-    // A lightweight call that succeeds as soon as auth is reachable.
-    window.supabaseClient.auth
-      .getSession()
-      .then(function () {
-        setStatus("Connected to Supabase.", "ok");
-      })
-      .catch(function (err) {
-        console.error("Wheel Wise: Supabase connection failed", err);
-        setStatus("Could not reach Supabase.", "err");
-      });
+  if (!window.supabaseClient) {
+    setStatus("Supabase client not initialised. Check config.js.", "err");
+    return;
   }
 
-  checkConnection();
+  // Reflect auth state in the nav.
+  async function renderNav() {
+    var nav = document.getElementById("site-nav");
+    if (!nav) return;
 
-  // Placeholder handlers until the auth and listing pages exist.
-  var pending = [
-    ["nav-login", "Log in"],
-    ["nav-signup", "Sign up"],
-    ["cta-explore", "Find a vehicle"],
-    ["cta-list", "List your vehicle"],
-  ];
+    var user = null;
+    try {
+      user = await window.WheelWiseAuth.getUser();
+    } catch (e) {
+      /* not logged in */
+    }
 
-  pending.forEach(function (pair) {
-    var el = document.getElementById(pair[0]);
-    if (!el) return;
-    el.addEventListener("click", function (e) {
-      e.preventDefault();
-      console.log("Wheel Wise: '" + pair[1] + "' is not built yet.");
+    var loginLink = document.getElementById("nav-login");
+    var signupLink = document.getElementById("nav-signup");
+
+    if (user && loginLink && signupLink) {
+      loginLink.textContent = "My account";
+      loginLink.setAttribute("href", "account.html");
+      signupLink.textContent = "Log out";
+      signupLink.setAttribute("href", "#");
+      signupLink.addEventListener("click", async function (e) {
+        e.preventDefault();
+        await window.WheelWiseAuth.signOut();
+        window.location.reload();
+      });
+    }
+  }
+
+  window.supabaseClient.auth
+    .getSession()
+    .then(function () {
+      setStatus("Connected.", "ok");
+      return renderNav();
+    })
+    .catch(function (err) {
+      console.error("Wheel Wise: Supabase connection failed", err);
+      setStatus("Could not reach Supabase.", "err");
     });
-  });
 })();

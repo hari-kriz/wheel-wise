@@ -214,3 +214,129 @@ a {
     display: none;
   }
 }
+
+/* ---------- Auth / form pages ---------- */
+.auth-wrap {
+  max-width: 440px;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+}
+
+.auth-card {
+  background: var(--ww-bg);
+  border: 1px solid var(--ww-border);
+  border-radius: var(--ww-radius);
+  box-shadow: var(--ww-shadow);
+  padding: 2rem;
+}
+
+.auth-card h1 {
+  font-size: 1.6rem;
+  margin-bottom: 0.25rem;
+}
+
+.auth-card .sub {
+  color: var(--ww-ink-soft);
+  margin: 0 0 1.5rem;
+}
+
+.field {
+  margin-bottom: 1rem;
+}
+
+.field label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 0.35rem;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid var(--ww-border);
+  border-radius: 10px;
+  font: inherit;
+  background: #fff;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: 2px solid var(--ww-primary);
+  outline-offset: 1px;
+  border-color: var(--ww-primary);
+}
+
+.field .hint {
+  font-size: 0.8rem;
+  color: var(--ww-ink-soft);
+  margin-top: 0.3rem;
+}
+
+.btn-block {
+  width: 100%;
+  text-align: center;
+}
+
+.form-msg {
+  margin: 0 0 1rem;
+  padding: 0.7rem 0.85rem;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  display: none;
+}
+
+.form-msg.show {
+  display: block;
+}
+
+.form-msg.error {
+  background: #fdecea;
+  color: #b3261e;
+  border: 1px solid #f5c2bd;
+}
+
+.form-msg.success {
+  background: #e7f6ec;
+  color: #1a7f4b;
+  border: 1px solid #b6e2c6;
+}
+
+.auth-alt {
+  text-align: center;
+  margin-top: 1.25rem;
+  color: var(--ww-ink-soft);
+  font-size: 0.92rem;
+}
+
+.auth-alt a {
+  color: var(--ww-primary);
+  font-weight: 600;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.badge-verified {
+  background: #e7f6ec;
+  color: #1a7f4b;
+}
+
+.badge-pending {
+  background: #fff4e0;
+  color: #9a6700;
+}
+
+.badge-unverified,
+.badge-rejected {
+  background: #fdecea;
+  color: #b3261e;
+}
