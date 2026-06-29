@@ -1,0 +1,216 @@
+/* Wheel Wise — global styles (v1 scaffold) */
+
+:root {
+  --ww-ink: #14181f;
+  --ww-ink-soft: #4a5567;
+  --ww-bg: #ffffff;
+  --ww-bg-muted: #f4f6fa;
+  --ww-primary: #1f6feb;
+  --ww-primary-dark: #1858c4;
+  --ww-border: #dfe4ec;
+  --ww-radius: 12px;
+  --ww-shadow: 0 6px 24px rgba(20, 24, 31, 0.08);
+  --ww-max: 1080px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--ww-ink);
+  background: var(--ww-bg);
+  line-height: 1.55;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+  margin: 0 0 0.5em;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ---------- Header ---------- */
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+  max-width: var(--ww-max);
+  margin: 0 auto;
+}
+
+.brand {
+  font-size: 1.4rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.brand span {
+  color: var(--ww-primary);
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.site-nav a {
+  color: var(--ww-ink-soft);
+  font-weight: 600;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  padding: 0.6rem 1.1rem;
+  border-radius: var(--ww-radius);
+  font-weight: 700;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.btn-lg {
+  padding: 0.85rem 1.5rem;
+  font-size: 1.05rem;
+}
+
+.btn-primary {
+  background: var(--ww-primary);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: var(--ww-primary-dark);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--ww-ink);
+  border-color: var(--ww-border);
+}
+
+.btn-ghost:hover {
+  background: var(--ww-bg-muted);
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  max-width: var(--ww-max);
+  margin: 0 auto;
+  padding: 4rem 1.5rem 3rem;
+}
+
+.hero-content {
+  max-width: 640px;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  letter-spacing: -0.02em;
+}
+
+.hero-sub {
+  font-size: 1.2rem;
+  color: var(--ww-ink-soft);
+  margin-bottom: 1.75rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.hero-status {
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+  color: var(--ww-ink-soft);
+}
+
+.hero-status.ok {
+  color: #1a7f4b;
+}
+
+.hero-status.err {
+  color: #c0392b;
+}
+
+/* ---------- Sections ---------- */
+.section {
+  max-width: var(--ww-max);
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+.section-muted {
+  background: var(--ww-bg-muted);
+  max-width: none;
+}
+
+.section-muted h2,
+.section-muted .disclaimer {
+  max-width: var(--ww-max);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section h2 {
+  font-size: 1.8rem;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+}
+
+.card {
+  background: var(--ww-bg);
+  border: 1px solid var(--ww-border);
+  border-radius: var(--ww-radius);
+  padding: 1.5rem;
+  box-shadow: var(--ww-shadow);
+}
+
+.card h3 {
+  font-size: 1.15rem;
+}
+
+.disclaimer {
+  color: var(--ww-ink-soft);
+  font-size: 0.98rem;
+  border-left: 4px solid var(--ww-primary);
+  padding: 0.5rem 0 0.5rem 1rem;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  text-align: center;
+  color: var(--ww-ink-soft);
+  font-size: 0.9rem;
+  padding: 2.5rem 1.5rem;
+  border-top: 1px solid var(--ww-border);
+}
+
+@media (max-width: 600px) {
+  .site-nav a:not(.btn) {
+    display: none;
+  }
+}

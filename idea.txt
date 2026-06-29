@@ -1,0 +1,663 @@
+Project Vision Document
+
+Project Name (Working Title)
+
+Wheel Wise (Working Name)
+
+Tagline: Drive,Discover,Decide.
+
+---
+
+1. Executive Summary
+
+Wheel Wise is a peer-to-peer marketplace that connects prospective buyers with real product owners, allowing them to experience products in real-world conditions before making a purchase.
+
+Unlike traditional showroom demonstrations, Wheel Wise enables users to interact with everyday owners who use these products regularly. The platform focuses on authenticity, transparency, and real-life ownership experiences rather than sales-driven demonstrations.
+
+The initial focus will be on motorcycles and cars, with future expansion into premium consumer products.
+
+---
+
+2. Problem Statement
+
+Purchasing a vehicle is a significant financial commitment.
+
+Although dealerships offer demo vehicles and test rides, these experiences are often limited because:
+
+- Demo vehicles are maintained differently from regular vehicles.
+- Sales representatives naturally highlight positives while minimizing drawbacks.
+- Short showroom routes fail to represent daily usage.
+- Buyers cannot understand long-term ownership experience.
+
+As a result, many customers purchase vehicles without experiencing:
+
+- Daily city riding
+- Highway comfort
+- Fuel efficiency
+- Service costs
+- Reliability
+- Maintenance expenses
+- Real owner satisfaction
+
+There is currently no platform dedicated to connecting buyers with verified owners willing to share genuine ownership experiences.
+
+---
+
+3. Vision
+
+Create the world's largest community-driven "Experience Before Purchase" platform where every major purchase can be experienced through real owners rather than marketing materials.
+
+---
+
+4. Mission
+
+Enable confident purchasing decisions by providing authentic, real-world product experiences through trusted community members.
+
+---
+
+5. Core Value Proposition
+
+Instead of asking:
+
+«"What does the company say?"»
+
+Users ask:
+
+«"What do actual owners experience every day?"»
+
+The platform transforms ownership into a monetizable asset while helping future buyers avoid expensive purchasing mistakes.
+
+---
+
+6. Target Audience
+
+Phase 1
+
+- Motorcycle buyers
+- Car buyers
+
+Primary demographic:
+
+- Age 18–40
+- First-time buyers
+- Vehicle enthusiasts
+- Upgraders
+
+---
+
+Phase 2
+
+Premium products such as:
+
+- Cameras
+- Camera lenses
+- Drones
+- VR headsets
+- Gaming equipment
+- Electric scooters
+- Musical instruments
+- High-end electronics
+
+---
+
+7. User Personas
+
+Owner
+
+Someone who already owns a vehicle and is willing to share their ownership experience.
+
+Goals:
+
+- Earn additional income.
+- Help others make informed decisions.
+- Meet enthusiasts.
+
+---
+
+Explorer
+
+Someone researching a future purchase.
+
+Goals:
+
+- Experience products before buying.
+- Ask honest questions.
+- Compare multiple products.
+- Reduce purchase risk.
+
+---
+
+8. Platform Philosophy
+
+Wheel Wise is NOT:
+
+- A rental marketplace.
+- A vehicle sharing service.
+- A used vehicle marketplace.
+
+Wheel Wise IS:
+
+A platform that facilitates genuine product experiences before purchasing decisions.
+
+The experience includes:
+
+- Product walkthrough
+- Ownership discussion
+- Real-life ride
+- Honest Q&A
+- Daily usability insights
+
+---
+
+9. Product Categories
+
+Initially:
+
+Motorcycles
+
+Examples:
+
+- Duke 250
+- Interceptor 650
+- Himalayan
+- Apache RTR
+- MT-15
+- CB350
+
+---
+
+Cars
+
+Examples:
+
+- Honda City
+- Virtus
+- Nexon
+- Creta
+- Verna
+- Slavia
+
+---
+
+Future:
+
+- Cameras
+- Gaming
+- Technology
+- Musical instruments
+
+---
+
+10. Business Model
+
+Explorer books an experience.
+
+Booking Fee
+
+↓
+
+Platform processes payment
+
+↓
+
+Experience completed
+
+↓
+
+Payment distributed
+
+Example
+
+Booking Price:
+
+₹500
+
+Distribution:
+
+Owner receives:
+80%
+
+Platform commission:
+20%
+
+Additional future revenue:
+
+- Premium memberships
+- Featured listings
+- Insurance fee
+- Brand partnerships
+- Financing referrals
+- Accessories marketplace
+- Verified owner subscriptions
+
+---
+
+11. Trust Model
+
+Trust is the platform's foundation.
+
+Each owner profile contains:
+
+- Identity verification
+- Driving license verification
+- Profile photograph
+- Vehicle verification
+- Ownership duration
+- Total completed experiences
+- Ratings
+- Reviews
+- Response time
+- Reliability score
+
+---
+
+12. User Journey
+
+Owner Flow
+
+Step 1
+
+Create account
+
+↓
+
+Identity verification
+
+↓
+
+Complete profile
+
+---
+
+Step 2
+
+Register vehicle
+
+Information includes:
+
+- Brand
+- Model
+- Variant
+- Year
+- Color
+- Transmission
+- Fuel type
+- Odometer
+- City
+- Photos
+
+---
+
+Step 3
+
+Set availability
+
+Examples:
+
+Weekdays
+
+Weekends
+
+Morning
+
+Evening
+
+Specific dates
+
+---
+
+Step 4
+
+Define pricing
+
+Owner chooses:
+
+- Base experience fee
+- Ride duration
+- Meeting location preferences
+
+---
+
+Step 5
+
+Receive booking requests
+
+Accept
+
+Decline
+
+Reschedule
+
+---
+
+Step 6
+
+Conduct experience
+
+Meet explorer
+
+Discuss ownership
+
+Ride together
+
+Answer questions
+
+Complete booking
+
+---
+
+Step 7
+
+Receive earnings
+
+Platform deducts commission.
+
+Owner receives payout.
+
+---
+
+13. Explorer Flow
+
+Create account
+
+↓
+
+Complete verification
+
+↓
+
+Search nearby vehicles
+
+↓
+
+Apply filters
+
+↓
+
+View owner profiles
+
+↓
+
+Compare multiple owners
+
+↓
+
+Choose experience
+
+↓
+
+Book
+
+↓
+
+Complete payment
+
+↓
+
+Attend experience
+
+↓
+
+Rate owner
+
+↓
+
+Leave review
+
+---
+
+14. Search Experience
+
+Users can search by:
+
+Brand
+
+Model
+
+Variant
+
+Transmission
+
+Fuel
+
+Price range
+
+City
+
+Distance
+
+Availability
+
+Rating
+
+Verified owners only
+
+Experience fee
+
+---
+
+15. Owner Profile
+
+Each owner page includes:
+
+Profile photo
+
+Verification badges
+
+Years of ownership
+
+Ownership story
+
+Number of completed experiences
+
+Average rating
+
+Languages spoken
+
+Available timings
+
+Vehicle photos
+
+Ride history
+
+Owner recommendations
+
+---
+
+16. Vehicle Profile
+
+Every listing contains:
+
+Vehicle specifications
+
+Real photographs
+
+Accessories installed
+
+Modifications
+
+Fuel efficiency
+
+Maintenance history (optional)
+
+Service experience
+
+Common issues
+
+Pros
+
+Cons
+
+Owner tips
+
+Would buy again?
+
+Yes / No
+
+---
+
+17. Experience Session
+
+Typical duration:
+
+30–60 minutes
+
+Suggested agenda
+
+Introduction
+
+↓
+
+Vehicle inspection
+
+↓
+
+Owner discussion
+
+↓
+
+Ride
+
+↓
+
+Questions
+
+↓
+
+Feedback
+
+↓
+
+Completion
+
+---
+
+18. Ratings
+
+Explorer rates:
+
+Friendliness
+
+Knowledge
+
+Punctuality
+
+Accuracy
+
+Overall experience
+
+---
+
+Owner rates explorer:
+
+Communication
+
+Driving behavior
+
+Punctuality
+
+Respectfulness
+
+Overall interaction
+
+---
+
+19. Safety Principles
+
+Safety is central to the platform.
+
+High-level considerations include:
+
+- Verified identities
+- Verified ownership
+- Driving license validation
+- Mutual ratings
+- Secure payment
+- Emergency contact support
+- Transparent communication
+- Clear experience guidelines
+
+---
+
+20. Community Guidelines
+
+Owners should:
+
+Be honest.
+
+Highlight positives.
+
+Highlight negatives.
+
+Never exaggerate.
+
+Never pressure explorers.
+
+---
+
+Explorers should:
+
+Respect vehicles.
+
+Respect owners.
+
+Arrive on time.
+
+Follow agreed rules.
+
+Provide honest reviews.
+
+---
+
+21. Future Features
+
+Wishlist
+
+Owner communities
+
+Ride events
+
+Comparison sessions
+
+Brand clubs
+
+Maintenance logs
+
+Ownership diary
+
+Vehicle upgrades
+
+Insurance partnerships
+
+Marketplace recommendations
+
+Purchase assistance
+
+AI-powered recommendation engine
+
+---
+
+22. Success Metrics
+
+Platform success can be measured using:
+
+- Number of verified owners
+- Active listings
+- Completed experiences
+- Repeat explorers
+- Average rating
+- Booking conversion rate
+- Owner earnings
+- Geographic coverage
+- Average response time
+- Customer satisfaction
+
+---
+
+23. Long-Term Vision
+
+Wheel Wise aims to become the default destination people visit before making any significant purchase.
+
+Rather than relying solely on advertisements, influencer reviews, or showroom demonstrations, consumers will gain confidence through genuine conversations and hands-on experiences with real owners.
+
+In the long term, the platform can evolve beyond vehicles into a broader ecosystem where any high-value product can be experienced before purchase, creating a trusted community built on transparency, knowledge sharing, and informed decision-making.

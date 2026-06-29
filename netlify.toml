@@ -1,0 +1,21 @@
+# Netlify configuration for Wheel Wise
+# Static site: the frontend lives in /public and needs no build step.
+
+[build]
+  publish = "public"
+  command = ""
+
+# Security headers applied to every response.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "geolocation=(), microphone=(), camera=()"
+
+# SPA-style fallback: serve index.html for unknown routes (client-side routing).
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
